@@ -1,0 +1,3 @@
+npx tsc --noEmit || { echo "❌ TypeScript error. Fix before committing."; exit 1; }
+npm run build || { echo "❌ Build failed. Fix before committing."; exit 1; }
+echo "✅ All good!"

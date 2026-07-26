@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #0a0a0c;
+  --surface: #17171a;
+  --paper: #f5f5f2;
+  --racing: #e4002b;
+  --muted: #a1a1aa;
+}
+
+@theme inline {
+  --color-ink: var(--ink);
+  --color-surface: var(--surface);
+  --color-paper: var(--paper);
+  --color-racing: var(--racing);
+  --color-muted: var(--muted);
+  --font-display: var(--font-syne);
+  --font-body: var(--font-outfit);
+}
+
+body {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+::selection {
+  background: var(--racing);
+  color: var(--paper);
+}
